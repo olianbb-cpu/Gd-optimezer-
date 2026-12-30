@@ -1,0 +1,18 @@
+{
+	"geode": "6.2.0",
+	"gd": {
+		"android": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "gdoptimezer.gd_optimezer",
+	"name": "GD optimezer",
+	"version": "v1.0.0",
+	"developer": "gdoptimezer",
+	"description": "Quita efectos visuales para aliviar el telefono.",
+	"settings": {
+		"no-particles": { "type": "bool", "name": "Ocultar particulas", "default": true },
+		"no-glow": { "type": "bool", "name": "Quitar brillo", "description": "Se aplica al volver a entrar al nivel.", "default": true },
+		"no-shake": { "type": "bool", "name": "Quitar temblor de camara", "default": true },
+		"no-effects": { "type": "bool", "name": "Ocultar ondas y destellos", "default": true }
+	}
+}
